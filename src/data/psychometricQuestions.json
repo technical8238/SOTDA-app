@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 1,
+    "question": "When you meet new people, how do you usually feel?",
+    "category": "personality",
+    "options": [
+      { "text": "Excited and eager to talk", "score": 4 },
+      { "text": "Comfortable after a few minutes", "score": 3 },
+      { "text": "A bit nervous but manage okay", "score": 2 },
+      { "text": "Very uncomfortable and avoid it", "score": 1 }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How do you handle a disagreement with a friend?",
+    "category": "personality",
+    "options": [
+      { "text": "Talk it out calmly and find a solution", "score": 4 },
+      { "text": "Listen first, then share my view", "score": 3 },
+      { "text": "Avoid the topic to keep peace", "score": 2 },
+      { "text": "Get upset and stop talking", "score": 1 }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "When starting a new project, what do you do first?",
+    "category": "personality",
+    "options": [
+      { "text": "Make a detailed plan and timeline", "score": 4 },
+      { "text": "Think about the big picture then plan", "score": 3 },
+      { "text": "Jump in and figure it out along the way", "score": 2 },
+      { "text": "Wait for someone to tell me what to do", "score": 1 }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How do you react when things don't go as planned?",
+    "category": "personality",
+    "options": [
+      { "text": "Quickly adjust and find a new approach", "score": 4 },
+      { "text": "Take a moment, then try another way", "score": 3 },
+      { "text": "Feel frustrated but keep trying", "score": 2 },
+      { "text": "Give up and move on to something else", "score": 1 }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Which describes your ideal work style?",
+    "category": "personality",
+    "options": [
+      { "text": "Leading a team and making decisions", "score": 4 },
+      { "text": "Collaborating with others on ideas", "score": 3 },
+      { "text": "Working independently with clear instructions", "score": 2 },
+      { "text": "Following directions without much input", "score": 1 }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How do you feel about public speaking?",
+    "category": "personality",
+    "options": [
+      { "text": "I enjoy it and feel confident", "score": 4 },
+      { "text": "I can do it if I prepare well", "score": 3 },
+      { "text": "I feel nervous but manage somehow", "score": 2 },
+      { "text": "I avoid it at all costs", "score": 1 }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "When you have free time, what do you prefer?",
+    "category": "personality",
+    "options": [
+      { "text": "Explore new hobbies or learn something", "score": 4 },
+      { "text": "Spend time with friends or family", "score": 3 },
+      { "text": "Watch movies or relax at home", "score": 2 },
+      { "text": "Sleep or do nothing special", "score": 1 }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How do you handle stress before exams?",
+    "category": "personality",
+    "options": [
+      { "text": "Follow my study plan and stay calm", "score": 4 },
+      { "text": "Study harder and take short breaks", "score": 3 },
+      { "text": "Feel anxious but push through", "score": 2 },
+      { "text": "Panic and struggle to focus", "score": 1 }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What best describes your daily routine?",
+    "category": "personality",
+    "options": [
+      { "text": "Well-organized with set schedules", "score": 4 },
+      { "text": "Mostly planned with some flexibility", "score": 3 },
+      { "text": "Loosely planned, go with the flow", "score": 2 },
+      { "text": "No routine, very unpredictable", "score": 1 }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How do you make important decisions?",
+    "category": "personality",
+    "options": [
+      { "text": "Gather information and analyze options", "score": 4 },
+      { "text": "Discuss with trusted people then decide", "score": 3 },
+      { "text": "Go with what feels right at the moment", "score": 2 },
+      { "text": "Let others decide for me", "score": 1 }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "When working in a group, what role do you usually take?",
+    "category": "personality",
+    "options": [
+      { "text": "Leader who organizes and delegates", "score": 4 },
+      { "text": "Contributor who shares good ideas", "score": 3 },
+      { "text": "Helper who supports others' ideas", "score": 2 },
+      { "text": "Quiet member who does minimal work", "score": 1 }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "How do you respond to criticism?",
+    "category": "personality",
+    "options": [
+      { "text": "Accept it and work on improving", "score": 4 },
+      { "text": "Consider it carefully before reacting", "score": 3 },
+      { "text": "Feel hurt but try to ignore it", "score": 2 },
+      { "text": "Get defensive and argue back", "score": 1 }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What motivates you the most?",
+    "category": "personality",
+    "options": [
+      { "text": "Achieving goals and personal growth", "score": 4 },
+      { "text": "Recognition and appreciation from others", "score": 3 },
+      { "text": "Financial rewards and stability", "score": 2 },
+      { "text": "I'm not sure what motivates me", "score": 1 }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How do you deal with failure?",
+    "category": "personality",
+    "options": [
+      { "text": "Learn from it and try again smarter", "score": 4 },
+      { "text": "Take time to reflect then move on", "score": 3 },
+      { "text": "Feel discouraged for a while", "score": 2 },
+      { "text": "Blame others or circumstances", "score": 1 }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "How comfortable are you with change?",
+    "category": "personality",
+    "options": [
+      { "text": "I embrace change as an opportunity", "score": 4 },
+      { "text": "I adapt reasonably well over time", "score": 3 },
+      { "text": "I prefer things to stay the same", "score": 2 },
+      { "text": "I strongly resist change", "score": 1 }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "How do you express your feelings?",
+    "category": "personality",
+    "options": [
+      { "text": "Openly and clearly to others", "score": 4 },
+      { "text": "With close friends or family", "score": 3 },
+      { "text": "Through writing or art, not talking", "score": 2 },
+      { "text": "I keep everything to myself", "score": 1 }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What is your approach to deadlines?",
+    "category": "personality",
+    "options": [
+      { "text": "Always finish ahead of time", "score": 4 },
+      { "text": "Meet deadlines with some time to spare", "score": 3 },
+      { "text": "Finish right at the last minute", "score": 2 },
+      { "text": "Often miss deadlines", "score": 1 }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "How do you handle multiple tasks at once?",
+    "category": "personality",
+    "options": [
+      { "text": "Prioritize and manage them efficiently", "score": 4 },
+      { "text": "Handle a few at a time in order", "score": 3 },
+      { "text": "Get overwhelmed but try to cope", "score": 2 },
+      { "text": "Shut down and can't focus on any", "score": 1 }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "How curious are you about learning new things?",
+    "category": "personality",
+    "options": [
+      { "text": "Very curious, always seeking to learn", "score": 4 },
+      { "text": "Curious about topics that interest me", "score": 3 },
+      { "text": "I learn only when required", "score": 2 },
+      { "text": "I don't care much about learning new things", "score": 1 }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "How do you show empathy towards others?",
+    "category": "personality",
+    "options": [
+      { "text": "Actively listen and offer support", "score": 4 },
+      { "text": "Try to understand and help when I can", "score": 3 },
+      { "text": "Feel bad but don't know how to help", "score": 2 },
+      { "text": "I don't really pay attention to others' feelings", "score": 1 }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "How do you handle conflicts in a team?",
+    "category": "personality",
+    "options": [
+      { "text": "Mediate and help find common ground", "score": 4 },
+      { "text": "Suggest compromises calmly", "score": 3 },
+      { "text": "Stay quiet and hope it resolves", "score": 2 },
+      { "text": "Take sides and make it worse", "score": 1 }
+    ]
+  },
+  {
+    "id": 22,
+    "question": "What describes your energy level during the day?",
+    "category": "personality",
+    "options": [
+      { "text": "Consistently energetic and focused", "score": 4 },
+      { "text": "Productive during peak hours", "score": 3 },
+      { "text": "Fluctuates a lot throughout the day", "score": 2 },
+      { "text": "Usually low energy and tired", "score": 1 }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "How do you feel about taking responsibility?",
+    "category": "personality",
+    "options": [
+      { "text": "I take ownership willingly and confidently", "score": 4 },
+      { "text": "I accept it when given to me", "score": 3 },
+      { "text": "I feel nervous about it but try", "score": 2 },
+      { "text": "I avoid it whenever possible", "score": 1 }
+    ]
+  },
+  {
+    "id": 24,
+    "question": "How patient are you when results take time?",
+    "category": "personality",
+    "options": [
+      { "text": "Very patient, I trust the process", "score": 4 },
+      { "text": "Fairly patient with realistic expectations", "score": 3 },
+      { "text": "Impatient but manage to wait", "score": 2 },
+      { "text": "Very impatient and often quit", "score": 1 }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "How honest are you when it's difficult?",
+    "category": "personality",
+    "options": [
+      { "text": "Always honest even when it's hard", "score": 4 },
+      { "text": "Honest in important matters", "score": 3 },
+      { "text": "Sometimes stretch the truth to avoid trouble", "score": 2 },
+      { "text": "Often lie to make things easier", "score": 1 }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "If a shirt costs ₹200 after 20% discount, what was the original price?",
+    "category": "aptitude",
+    "options": [
+      { "text": "₹250", "score": 4 },
+      { "text": "₹240", "score": 2 },
+      { "text": "₹220", "score": 1 },
+      { "text": "₹280", "score": 3 }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "What comes next in the series: 2, 6, 18, 54, ?",
+    "category": "aptitude",
+    "options": [
+      { "text": "162", "score": 4 },
+      { "text": "108", "score": 2 },
+      { "text": "216", "score": 3 },
+      { "text": "148", "score": 1 }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "If A = 1, B = 2, C = 3, what is the value of the word 'CAB'?",
+    "category": "aptitude",
+    "options": [
+      { "text": "6", "score": 4 },
+      { "text": "312", "score": 2 },
+      { "text": "9", "score": 3 },
+      { "text": "5", "score": 1 }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "A train travels 60 km in 1 hour. How far will it travel in 2.5 hours?",
+    "category": "aptitude",
+    "options": [
+      { "text": "150 km", "score": 4 },
+      { "text": "120 km", "score": 2 },
+      { "text": "180 km", "score": 3 },
+      { "text": "125 km", "score": 1 }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Which number does not belong: 4, 9, 16, 25, 36, 49, 64, 81, 100, 121?",
+    "category": "aptitude",
+    "options": [
+      { "text": "All belong (all are perfect squares)", "score": 4 },
+      { "text": "4", "score": 1 },
+      { "text": "49", "score": 2 },
+      { "text": "100", "score": 3 }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "If 5 workers complete a task in 10 days, how many days will 2 workers take?",
+    "category": "aptitude",
+    "options": [
+      { "text": "25 days", "score": 4 },
+      { "text": "4 days", "score": 1 },
+      { "text": "20 days", "score": 3 },
+      { "text": "15 days", "score": 2 }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "What is the missing number: 3, 9, 27, 81, ?, 729?",
+    "category": "aptitude",
+    "options": [
+      { "text": "243", "score": 4 },
+      { "text": "162", "score": 2 },
+      { "text": "324", "score": 3 },
+      { "text": "256", "score": 1 }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "If a rectangle has length 12 and width 8, what is its area?",
+    "category": "aptitude",
+    "options": [
+      { "text": "96", "score": 4 },
+      { "text": "40", "score": 2 },
+      { "text": "20", "score": 1 },
+      { "text": "80", "score": 3 }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Which figure comes next: △, □, ○, △, □, ?",
+    "category": "aptitude",
+    "options": [
+      { "text": "○", "score": 4 },
+      { "text": "△", "score": 2 },
+      { "text": "□", "score": 1 },
+      { "text": "◇", "score": 3 }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "A clock shows 3:15. What is the angle between the hour and minute hands?",
+    "category": "aptitude",
+    "options": [
+      { "text": "7.5 degrees", "score": 4 },
+      { "text": "15 degrees", "score": 2 },
+      { "text": "0 degrees", "score": 1 },
+      { "text": "90 degrees", "score": 3 }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "If you flip a fair coin 3 times, what is the probability of getting 3 heads?",
+    "category": "aptitude",
+    "options": [
+      { "text": "1/8", "score": 4 },
+      { "text": "1/6", "score": 2 },
+      { "text": "1/4", "score": 3 },
+      { "text": "1/2", "score": 1 }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "What is 15% of 200?",
+    "category": "aptitude",
+    "options": [
+      { "text": "30", "score": 4 },
+      { "text": "25", "score": 2 },
+      { "text": "35", "score": 3 },
+      { "text": "20", "score": 1 }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "If CLOUD is coded as DMVPE, how is RAIN coded?",
+    "category": "aptitude",
+    "options": [
+      { "text": "SBJO", "score": 4 },
+      { "text": "QBHM", "score": 2 },
+      { "text": "RCJO", "score": 1 },
+      { "text": "SCKP", "score": 3 }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "A is B's brother. C is B's mother. D is C's father. How is A related to D?",
+    "category": "aptitude",
+    "options": [
+      { "text": "Grandson", "score": 4 },
+      { "text": "Son", "score": 2 },
+      { "text": "Grandfather", "score": 1 },
+      { "text": "Nephew", "score": 3 }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "How many times do the hands of a clock coincide in 12 hours?",
+    "category": "aptitude",
+    "options": [
+      { "text": "11", "score": 4 },
+      { "text": "12", "score": 2 },
+      { "text": "10", "score": 3 },
+      { "text": "24", "score": 1 }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "If the day after tomorrow is Wednesday, what day is today?",
+    "category": "aptitude",
+    "options": [
+      { "text": "Monday", "score": 4 },
+      { "text": "Tuesday", "score": 2 },
+      { "text": "Sunday", "score": 3 },
+      { "text": "Thursday", "score": 1 }
+    ]
+  },
+  {
+    "id": 42,
+    "question": "What is the average of 10, 20, 30, 40, and 50?",
+    "category": "aptitude",
+    "options": [
+      { "text": "30", "score": 4 },
+      { "text": "25", "score": 2 },
+      { "text": "35", "score": 3 },
+      { "text": "40", "score": 1 }
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Complete the analogy: Doctor : Hospital :: Teacher : ?",
+    "category": "aptitude",
+    "options": [
+      { "text": "School", "score": 4 },
+      { "text": "Student", "score": 2 },
+      { "text": "Education", "score": 3 },
+      { "text": "Classroom", "score": 1 }
+    ]
+  },
+  {
+    "id": 44,
+    "question": "A bag has 3 red and 5 blue balls. What is the probability of picking a red ball?",
+    "category": "aptitude",
+    "options": [
+      { "text": "3/8", "score": 4 },
+      { "text": "3/5", "score": 2 },
+      { "text": "1/2", "score": 3 },
+      { "text": "5/8", "score": 1 }
+    ]
+  },
+  {
+    "id": 45,
+    "question": "If FRIEND is coded as HUMGPF, how is CANDLE coded?",
+    "category": "aptitude",
+    "options": [
+      { "text": "ECRGNH", "score": 4 },
+      { "text": "ECPFNG", "score": 2 },
+      { "text": "DCPFNG", "score": 1 },
+      { "text": "ECQGNI", "score": 3 }
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Find the odd one out: Apple, Mango, Potato, Banana",
+    "category": "aptitude",
+    "options": [
+      { "text": "Potato (it's a vegetable)", "score": 4 },
+      { "text": "Apple", "score": 1 },
+      { "text": "Mango", "score": 2 },
+      { "text": "Banana", "score": 3 }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "What is the next prime number after 23?",
+    "category": "aptitude",
+    "options": [
+      { "text": "29", "score": 4 },
+      { "text": "25", "score": 1 },
+      { "text": "27", "score": 2 },
+      { "text": "31", "score": 3 }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "A shopkeeper buys an item for ₹80 and sells it for ₹100. What is the profit percentage?",
+    "category": "aptitude",
+    "options": [
+      { "text": "25%", "score": 4 },
+      { "text": "20%", "score": 2 },
+      { "text": "30%", "score": 3 },
+      { "text": "15%", "score": 1 }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "If you arrange the letters of the word 'LISTEN', you get the name of a:",
+    "category": "aptitude",
+    "options": [
+      { "text": "Silent (anagram)", "score": 4 },
+      { "text": "Country", "score": 1 },
+      { "text": "Animal", "score": 2 },
+      { "text": "River", "score": 3 }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "What comes next: 1, 1, 2, 3, 5, 8, 13, ?",
+    "category": "aptitude",
+    "options": [
+      { "text": "21", "score": 4 },
+      { "text": "20", "score": 2 },
+      { "text": "26", "score": 3 },
+      { "text": "15", "score": 1 }
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Which activity excites you the most?",
+    "category": "interest",
+    "options": [
+      { "text": "Building or fixing things with technology", "score": 4 },
+      { "text": "Creating art, music, or writing", "score": 3 },
+      { "text": "Helping people solve their problems", "score": 2 },
+      { "text": "Managing money or running a business", "score": 1 }
+    ]
+  },
+  {
+    "id": 52,
+    "question": "If you could spend a day learning about one topic, which would you choose?",
+    "category": "interest",
+    "options": [
+      { "text": "How computers and AI work", "score": 4 },
+      { "text": "Human psychology and behavior", "score": 3 },
+      { "text": "Business strategies and startups", "score": 2 },
+      { "text": "Environmental science and nature", "score": 1 }
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Which type of TV shows do you enjoy most?",
+    "category": "interest",
+    "options": [
+      { "text": "Science and technology documentaries", "score": 4 },
+      { "text": "Drama and creative storytelling", "score": 3 },
+      { "text": "Business and finance shows", "score": 2 },
+      { "text": "Social and community programs", "score": 1 }
+    ]
+  },
+  {
+    "id": 54,
+    "question": "What kind of school projects do you enjoy most?",
+    "category": "interest",
+    "options": [
+      { "text": "Science experiments and research", "score": 4 },
+      { "text": "Creative presentations and designs", "score": 3 },
+      { "text": "Business plans and marketing ideas", "score": 2 },
+      { "text": "Social surveys and community work", "score": 1 }
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Which career field sounds most interesting to you?",
+    "category": "interest",
+    "options": [
+      { "text": "Software development and engineering", "score": 4 },
+      { "text": "Design, media, and entertainment", "score": 3 },
+      { "text": "Healthcare and medicine", "score": 2 },
+      { "text": "Finance and entrepreneurship", "score": 1 }
+    ]
+  },
+  {
+    "id": 56,
+    "question": "What would you do if you had ₹1 lakh to invest?",
+    "category": "interest",
+    "options": [
+      { "text": "Start a small tech-based business", "score": 4 },
+      { "text": "Invest in learning a creative skill", "score": 3 },
+      { "text": "Save it in a bank for future security", "score": 2 },
+      { "text": "Donate to a cause I care about", "score": 1 }
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Which subject do you look forward to the most?",
+    "category": "interest",
+    "options": [
+      { "text": "Mathematics and Computer Science", "score": 4 },
+      { "text": "Literature and Fine Arts", "score": 3 },
+      { "text": "Biology and Health Sciences", "score": 2 },
+      { "text": "Economics and Business Studies", "score": 1 }
+    ]
+  },
+  {
+    "id": 58,
+    "question": "What type of books do you prefer reading?",
+    "category": "interest",
+    "options": [
+      { "text": "Technology and innovation books", "score": 4 },
+      { "text": "Fiction, poetry, and creative writing", "score": 3 },
+      { "text": "Self-help and personal development", "score": 2 },
+      { "text": "Business biographies and success stories", "score": 1 }
+    ]
+  },
+  {
+    "id": 59,
+    "question": "If you could invent something, what would it be?",
+    "category": "interest",
+    "options": [
+      { "text": "A smart device that solves daily problems", "score": 4 },
+      { "text": "A new form of art or entertainment", "score": 3 },
+      { "text": "A medical breakthrough for a disease", "score": 2 },
+      { "text": "A system to help people manage money better", "score": 1 }
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Which extracurricular activity appeals to you most?",
+    "category": "interest",
+    "options": [
+      { "text": "Coding club or robotics team", "score": 4 },
+      { "text": "Drama, music, or art club", "score": 3 },
+      { "text": "Volunteering and social service", "score": 2 },
+      { "text": "Debate and entrepreneurship club", "score": 1 }
+    ]
+  },
+  {
+    "id": 61,
+    "question": "What kind of work environment do you prefer?",
+    "category": "interest",
+    "options": [
+      { "text": "Tech lab or innovation center", "score": 4 },
+      { "text": "Creative studio or open workspace", "score": 3 },
+      { "text": "Hospital, clinic, or research center", "score": 2 },
+      { "text": "Corporate office or business setting", "score": 1 }
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Which problem would you most like to solve?",
+    "category": "interest",
+    "options": [
+      { "text": "Making technology accessible to everyone", "score": 4 },
+      { "text": "Preserving culture and promoting arts", "score": 3 },
+      { "text": "Improving education in rural areas", "score": 2 },
+      { "text": "Reducing poverty through economic solutions", "score": 1 }
+    ]
+  },
+  {
+    "id": 63,
+    "question": "What type of news catches your attention first?",
+    "category": "interest",
+    "options": [
+      { "text": "Tech launches and scientific discoveries", "score": 4 },
+      { "text": "Entertainment and cultural events", "score": 3 },
+      { "text": "Health tips and medical breakthroughs", "score": 2 },
+      { "text": "Stock market and business trends", "score": 1 }
+    ]
+  },
+  {
+    "id": 64,
+    "question": "Which describes your ideal weekend?",
+    "category": "interest",
+    "options": [
+      { "text": "Trying out new gadgets or learning to code", "score": 4 },
+      { "text": "Visiting art galleries or watching films", "score": 3 },
+      { "text": "Spending time helping at a community center", "score": 2 },
+      { "text": "Reading about markets or planning a venture", "score": 1 }
+    ]
+  },
+  {
+    "id": 65,
+    "question": "What would make you proud of your career?",
+    "category": "interest",
+    "options": [
+      { "text": "Building something that changes how people live", "score": 4 },
+      { "text": "Creating work that inspires and moves people", "score": 3 },
+      { "text": "Directly improving people's health and well-being", "score": 2 },
+      { "text": "Building wealth and creating jobs", "score": 1 }
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Which type of people do you admire most?",
+    "category": "interest",
+    "options": [
+      { "text": "Inventors and tech innovators", "score": 4 },
+      { "text": "Artists, writers, and performers", "score": 3 },
+      { "text": "Doctors, nurses, and social workers", "score": 2 },
+      { "text": "Entrepreneurs and business leaders", "score": 1 }
+    ]
+  },
+  {
+    "id": 67,
+    "question": "If you had to teach a class, what would you teach?",
+    "category": "interest",
+    "options": [
+      { "text": "Computer programming or robotics", "score": 4 },
+      { "text": "Art, music, or creative writing", "score": 3 },
+      { "text": "Science or health education", "score": 2 },
+      { "text": "Business studies or economics", "score": 1 }
+    ]
+  },
+  {
+    "id": 68,
+    "question": "What kind of challenges excite you?",
+    "category": "interest",
+    "options": [
+      { "text": "Solving complex technical puzzles", "score": 4 },
+      { "text": "Creating something original and unique", "score": 3 },
+      { "text": "Understanding and helping people in need", "score": 2 },
+      { "text": "Finding profitable opportunities", "score": 1 }
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Which word best describes what you value most in work?",
+    "category": "interest",
+    "options": [
+      { "text": "Innovation", "score": 4 },
+      { "text": "Creativity", "score": 3 },
+      { "text": "Compassion", "score": 2 },
+      { "text": "Profit", "score": 1 }
+    ]
+  },
+  {
+    "id": 70,
+    "question": "What type of social media content do you engage with most?",
+    "category": "interest",
+    "options": [
+      { "text": "Tech reviews and tutorials", "score": 4 },
+      { "text": "Art, photography, and design posts", "score": 3 },
+      { "text": "Health and wellness content", "score": 2 },
+      { "text": "Business tips and motivational content", "score": 1 }
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Which research topic would you choose for a thesis?",
+    "category": "interest",
+    "options": [
+      { "text": "Impact of AI on future jobs", "score": 4 },
+      { "text": "Evolution of modern art forms", "score": 3 },
+      { "text": "Public health challenges in India", "score": 2 },
+      { "text": "Startup ecosystems in developing nations", "score": 1 }
+    ]
+  },
+  {
+    "id": 72,
+    "question": "What would you do if a friend came to you with a personal problem?",
+    "category": "interest",
+    "options": [
+      { "text": "Help them find a practical solution", "score": 4 },
+      { "text": "Listen and offer emotional support", "score": 3 },
+      { "text": "Suggest they talk to a professional", "score": 2 },
+      { "text": "Change the topic to cheer them up", "score": 1 }
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Which type of travel experience appeals to you most?",
+    "category": "interest",
+    "options": [
+      { "text": "Visiting tech hubs and innovation centers", "score": 4 },
+      { "text": "Exploring art museums and cultural sites", "score": 3 },
+      { "text": "Volunteering in rural communities", "score": 2 },
+      { "text": "Attending business conferences and expos", "score": 1 }
+    ]
+  },
+  {
+    "id": 74,
+    "question": "What kind of games do you enjoy most?",
+    "category": "interest",
+    "options": [
+      { "text": "Strategy and puzzle games", "score": 4 },
+      { "text": "Story-driven and role-playing games", "score": 3 },
+      { "text": "Team-based cooperative games", "score": 2 },
+      { "text": "Business simulation games", "score": 1 }
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Which future technology interests you the most?",
+    "category": "interest",
+    "options": [
+      { "text": "Artificial Intelligence and machine learning", "score": 4 },
+      { "text": "Virtual reality and immersive media", "score": 3 },
+      { "text": "Biotechnology and genetic engineering", "score": 2 },
+      { "text": "Blockchain and fintech innovations", "score": 1 }
+    ]
+  },
+  {
+    "id": 76,
+    "question": "You have two assignments due tomorrow. One is easy, the other is hard. What do you do first?",
+    "category": "decision",
+    "options": [
+      { "text": "Tackle the hard one first while I'm fresh", "score": 4 },
+      { "text": "Start with the easy one to build momentum", "score": 3 },
+      { "text": "Alternate between both to stay balanced", "score": 2 },
+      { "text": "Do the easy one and skip the hard one", "score": 1 }
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Your team project has a member who isn't contributing. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Talk to them directly and find out why", "score": 4 },
+      { "text": "Inform the team leader about the issue", "score": 3 },
+      { "text": "Do their share of work to meet the deadline", "score": 2 },
+      { "text": "Ignore it and focus on my own part", "score": 1 }
+    ]
+  },
+  {
+    "id": 78,
+    "question": "You're offered two jobs: one pays well but is boring, the other is exciting but pays less. What do you choose?",
+    "category": "decision",
+    "options": [
+      { "text": "The exciting one — growth matters more", "score": 4 },
+      { "text": "The well-paying one — financial stability first", "score": 3 },
+      { "text": "Try to negotiate a middle ground", "score": 2 },
+      { "text": "Can't decide and keep delaying", "score": 1 }
+    ]
+  },
+  {
+    "id": 79,
+    "question": "You accidentally break something at a friend's house. Nobody saw it. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Tell them honestly and offer to fix or replace it", "score": 4 },
+      { "text": "Mention it casually and apologize", "score": 3 },
+      { "text": "Wait to see if they notice, then admit it", "score": 2 },
+      { "text": "Say nothing and hope they don't find out", "score": 1 }
+    ]
+  },
+  {
+    "id": 80,
+    "question": "You have ₹500 left for the month. A friend invites you to a movie. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Politely decline and save the money for essentials", "score": 4 },
+      { "text": "Go but spend only on the ticket, no snacks", "score": 3 },
+      { "text": "Go and spend freely — you only live once", "score": 2 },
+      { "text": "Borrow money from someone to go", "score": 1 }
+    ]
+  },
+  {
+    "id": 81,
+    "question": "You see a classmate cheating on a test. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Report it to the teacher after the test", "score": 4 },
+      { "text": "Talk to the classmate privately about it", "score": 3 },
+      { "text": "Ignore it — it's not my problem", "score": 2 },
+      { "text": "Consider cheating too since others are doing it", "score": 1 }
+    ]
+  },
+  {
+    "id": 82,
+    "question": "You're running late for school and see someone who needs help on the way. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Stop and help — being late is less important", "score": 4 },
+      { "text": "Quickly help and then rush to school", "score": 3 },
+      { "text": "Tell someone else nearby to help them", "score": 2 },
+      { "text": "Walk past — I can't afford to be late again", "score": 1 }
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Your parents want you to choose a career path you don't like. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Explain my interests respectfully and suggest alternatives", "score": 4 },
+      { "text": "Research both paths and present a comparison", "score": 3 },
+      { "text": "Agree to their choice to avoid conflict", "score": 2 },
+      { "text": "Refuse to discuss it at all", "score": 1 }
+    ]
+  },
+  {
+    "id": 84,
+    "question": "You made a mistake at work/school that could get you in trouble. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Own up to it immediately and suggest a fix", "score": 4 },
+      { "text": "Tell someone I trust and ask for advice", "score": 3 },
+      { "text": "Try to fix it quietly before anyone notices", "score": 2 },
+      { "text": "Hope nobody finds out and move on", "score": 1 }
+    ]
+  },
+  {
+    "id": 85,
+    "question": "A friend asks you to copy your homework. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Refuse and offer to help them understand the topic", "score": 4 },
+      { "text": "Let them see it but not copy directly", "score": 3 },
+      { "text": "Let them copy — it doesn't hurt me", "score": 2 },
+      { "text": "Give them my homework without thinking twice", "score": 1 }
+    ]
+  },
+  {
+    "id": 86,
+    "question": "You get negative feedback on a project you worked hard on. How do you respond?",
+    "category": "decision",
+    "options": [
+      { "text": "Ask for specific suggestions and improve it", "score": 4 },
+      { "text": "Feel disappointed but try to fix the issues", "score": 3 },
+      { "text": "Defend my work and explain my choices", "score": 2 },
+      { "text": "Give up on the project entirely", "score": 1 }
+    ]
+  },
+  {
+    "id": 87,
+    "question": "You have to choose between attending a family event or a career-related workshop. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Attend the workshop — it's a long-term investment", "score": 4 },
+      { "text": "Go to the family event — relationships matter most", "score": 3 },
+      { "text": "Try to do both, even if it's exhausting", "score": 2 },
+      { "text": "Can't decide and end up missing both", "score": 1 }
+    ]
+  },
+  {
+    "id": 88,
+    "question": "A new student joins your class and seems lonely. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Introduce myself and invite them to join my group", "score": 4 },
+      { "text": "Smile and say hi when I get a chance", "score": 3 },
+      { "text": "Wait for someone else to approach them", "score": 2 },
+      { "text": "Don't really notice or care", "score": 1 }
+    ]
+  },
+  {
+    "id": 89,
+    "question": "You're given a leadership role but feel unsure about your abilities. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Accept it and learn by doing my best", "score": 4 },
+      { "text": "Accept with a plan to seek guidance from mentors", "score": 3 },
+      { "text": "Hesitantly accept but worry constantly", "score": 2 },
+      { "text": "Decline because I'm afraid of failing", "score": 1 }
+    ]
+  },
+  {
+    "id": 90,
+    "question": "You find a wallet on the ground with money and an ID. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Contact the owner using the ID and return it", "score": 4 },
+      { "text": "Hand it over to the nearest authority", "score": 3 },
+      { "text": "Take the money and leave the wallet", "score": 2 },
+      { "text": "Walk past without picking it up", "score": 1 }
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Your friend is being bullied online. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Report the bullies and support my friend publicly", "score": 4 },
+      { "text": "Privately comfort my friend and suggest reporting", "score": 3 },
+      { "text": "Tell my friend to just ignore it", "score": 2 },
+      { "text": "Stay out of it to avoid becoming a target too", "score": 1 }
+    ]
+  },
+  {
+    "id": 92,
+    "question": "You're choosing between two colleges. One is prestigious but far, the other is average but close to home. What do you pick?",
+    "category": "decision",
+    "options": [
+      { "text": "The prestigious one — better opportunities", "score": 4 },
+      { "text": "The closer one — family support matters", "score": 3 },
+      { "text": "Research both thoroughly before deciding", "score": 2 },
+      { "text": "Let my parents decide for me", "score": 1 }
+    ]
+  },
+  {
+    "id": 93,
+    "question": "You're overwhelmed with tasks. A friend asks for help. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Explain my situation and offer help later", "score": 4 },
+      { "text": "Help them quickly then get back to my work", "score": 3 },
+      { "text": "Drop everything and help them immediately", "score": 2 },
+      { "text": "Say no without any explanation", "score": 1 }
+    ]
+  },
+  {
+    "id": 94,
+    "question": "You have an idea that could improve a project, but others might not agree. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Present it confidently with supporting reasons", "score": 4 },
+      { "text": "Share it with a trusted teammate first for feedback", "score": 3 },
+      { "text": "Keep it to myself to avoid conflict", "score": 2 },
+      { "text": "Wait for someone else to suggest the same idea", "score": 1 }
+    ]
+  },
+  {
+    "id": 95,
+    "question": "You're given a tight deadline for an important project. How do you proceed?",
+    "category": "decision",
+    "options": [
+      { "text": "Break it into smaller tasks and prioritize ruthlessly", "score": 4 },
+      { "text": "Work extra hours to get it done on time", "score": 3 },
+      { "text": "Ask for an extension right away", "score": 2 },
+      { "text": "Rush through it and submit low-quality work", "score": 1 }
+    ]
+  },
+  {
+    "id": 96,
+    "question": "You see an opportunity to invest in a startup but it's risky. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Research thoroughly, then invest a calculated amount", "score": 4 },
+      { "text": "Consult a financial advisor before deciding", "score": 3 },
+      { "text": "Invest a small amount for the thrill of it", "score": 2 },
+      { "text": "Avoid it completely — risk is too scary", "score": 1 }
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Your team is stuck between two solutions. Both have pros and cons. What do you suggest?",
+    "category": "decision",
+    "options": [
+      { "text": "Create a comparison chart and vote democratically", "score": 4 },
+      { "text": "Suggest testing both on a small scale first", "score": 3 },
+      { "text": "Pick one randomly to save time", "score": 2 },
+      { "text": "Let the loudest person in the group decide", "score": 1 }
+    ]
+  },
+  {
+    "id": 98,
+    "question": "You're offered a promotion that requires relocating to another city. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Accept it — career growth is worth the move", "score": 4 },
+      { "text": "Discuss with family and weigh all factors", "score": 3 },
+      { "text": "Decline — I don't want to leave my comfort zone", "score": 2 },
+      { "text": "Can't decide and ask someone else to choose for me", "score": 1 }
+    ]
+  },
+  {
+    "id": 99,
+    "question": "A friend shares a secret with you and asks you not to tell anyone. Later, keeping the secret could harm someone. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Talk to my friend first, then take necessary action", "score": 4 },
+      { "text": "Seek advice from a trusted adult without revealing details", "score": 3 },
+      { "text": "Keep the secret — I promised not to tell", "score": 2 },
+      { "text": "Tell everyone because it's too much pressure", "score": 1 }
+    ]
+  },
+  {
+    "id": 100,
+    "question": "You're about to submit important work and notice a potential error. The deadline is in 5 minutes. What do you do?",
+    "category": "decision",
+    "options": [
+      { "text": "Quickly verify and fix the error before submitting", "score": 4 },
+      { "text": "Submit with a note about the possible error", "score": 3 },
+      { "text": "Submit as-is — there's no time to check", "score": 2 },
+      { "text": "Panic and miss the deadline entirely", "score": 1 }
+    ]
+  }
+]

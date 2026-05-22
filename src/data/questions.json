@@ -1,0 +1,1724 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "lastUpdated": "2024-04-28",
+    "totalQuestions": 99,
+    "totalCategories": 20,
+    "scoringMethod": "weighted_average"
+  },
+  "categories": [
+    {
+      "id": "artist_performing_arts",
+      "name": "Artist & Performing Arts",
+      "weight": 1.0,
+      "description": "Creative expression through art, music, dance, and performance"
+    },
+    {
+      "id": "business_management",
+      "name": "Business & Management",
+      "weight": 1.0,
+      "description": "Leadership, strategy, and organizational management"
+    },
+    {
+      "id": "marketing_media",
+      "name": "Marketing & Media",
+      "weight": 1.0,
+      "description": "Brand building, advertising, and media communication"
+    },
+    {
+      "id": "tech_expert",
+      "name": "Tech Expert (IT & Digital)",
+      "weight": 1.2,
+      "description": "Software development, data science, and digital technology"
+    },
+    {
+      "id": "research_innovation",
+      "name": "Research & Innovation",
+      "weight": 1.1,
+      "description": "Scientific research, innovation, and academic exploration"
+    },
+    {
+      "id": "education_teaching",
+      "name": "Education & Teaching",
+      "weight": 1.0,
+      "description": "Teaching, curriculum development, and educational leadership"
+    },
+    {
+      "id": "writing_communication",
+      "name": "Writing & Communication",
+      "weight": 1.0,
+      "description": "Journalism, content creation, and effective communication"
+    },
+    {
+      "id": "healthcare_medicine",
+      "name": "Healthcare & Medicine",
+      "weight": 1.1,
+      "description": "Medical care, health services, and healthcare administration"
+    },
+    {
+      "id": "law_legal",
+      "name": "Law & Legal Services",
+      "weight": 1.0,
+      "description": "Legal practice, judicial services, and legal consulting"
+    },
+    {
+      "id": "entrepreneurship",
+      "name": "Entrepreneurship & Startups",
+      "weight": 1.1,
+      "description": "Business creation, innovation, and startup management"
+    },
+    {
+      "id": "engineering_technology",
+      "name": "Engineering & Technology",
+      "weight": 1.1,
+      "description": "Engineering design, infrastructure, and technical innovation"
+    },
+    {
+      "id": "social_work",
+      "name": "Social Work & Community Development",
+      "weight": 1.0,
+      "description": "Community service, social welfare, and development programs"
+    },
+    {
+      "id": "civil_services",
+      "name": "Civil Services & Governance",
+      "weight": 1.1,
+      "description": "Public administration, governance, and policy making"
+    },
+    {
+      "id": "defence",
+      "name": "Defence & Armed Forces",
+      "weight": 1.0,
+      "description": "Military service, national security, and defence operations"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture & Rural Development",
+      "weight": 1.0,
+      "description": "Farming, agricultural science, and rural development"
+    },
+    {
+      "id": "finance_banking",
+      "name": "Finance & Banking",
+      "weight": 1.1,
+      "description": "Financial services, banking, and investment management"
+    },
+    {
+      "id": "environmental",
+      "name": "Environmental & Sustainability Careers",
+      "weight": 1.0,
+      "description": "Environmental science, sustainability, and green technology"
+    },
+    {
+      "id": "hospitality_tourism",
+      "name": "Hospitality & Tourism",
+      "weight": 1.0,
+      "description": "Hotel management, tourism, and hospitality services"
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Physical Education",
+      "weight": 1.0,
+      "description": "Sports, fitness training, and physical education"
+    },
+    {
+      "id": "data_analytics",
+      "name": "Data Analytics & Business Intelligence",
+      "weight": 1.2,
+      "description": "Data analysis, business intelligence, and analytics"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "text": "I am disciplined and physically fit.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 2,
+      "text": "I am skilled in writing, editing, or reporting.",
+      "category": "Writing & Communication",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["writing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Writing & Communication"
+    },
+    {
+      "id": 3,
+      "text": "I am interested in farming, food security, and rural livelihoods.",
+      "category": "Agriculture & Rural Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["agriculture", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Agriculture & Rural Development"
+    },
+    {
+      "id": 4,
+      "text": "I am passionate about Indian traditions and heritage.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 5,
+      "text": "I am skilled in mathematics and logic.",
+      "category": "Tech Expert (IT & Digital)",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["tech", "career", "assessment"],
+      "weightage": 1.2,
+      "explanation": "This question assesses aptitude for Tech Expert (IT & Digital)"
+    },
+    {
+      "id": 6,
+      "text": "I am empathetic and compassionate.",
+      "category": "Healthcare & Medicine",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["healthcare", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Healthcare & Medicine"
+    },
+    {
+      "id": 7,
+      "text": "I am motivated by patriotism and national service.",
+      "category": "Defence & Armed Forces",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["defence", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Defence & Armed Forces"
+    },
+    {
+      "id": 8,
+      "text": "I am curious about climate change solutions.",
+      "category": "Environmental & Sustainability Careers",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["environmental", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Environmental & Sustainability Careers"
+    },
+    {
+      "id": 9,
+      "text": "I am skilled in report writing and communication.",
+      "category": "Writing & Communication",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["writing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Writing & Communication"
+    },
+    {
+      "id": 10,
+      "text": "I am resilient in competition.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 11,
+      "text": "I am interested in psychology and studying people.",
+      "category": "Social Work & Community Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["social", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Social Work & Community Development"
+    },
+    {
+      "id": 12,
+      "text": "I am interested in banking and investment.",
+      "category": "Finance & Banking",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["finance", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Finance & Banking"
+    },
+    {
+      "id": 13,
+      "text": "I am motivated by innovation.",
+      "category": "Entrepreneurship & Startups",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["entrepreneurship", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Entrepreneurship & Startups"
+    },
+    {
+      "id": 14,
+      "text": "I am skilled at leadership and team-building.",
+      "category": "Business & Management",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["business", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Business & Management"
+    },
+    {
+      "id": 15,
+      "text": "I am interested in hospitality and tourism.",
+      "category": "Hospitality & Tourism",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["hospitality", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Hospitality & Tourism"
+    },
+    {
+      "id": 16,
+      "text": "I am patient with learners.",
+      "category": "Education & Teaching",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["education", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Education & Teaching"
+    },
+    {
+      "id": 17,
+      "text": "I am interested in justice and social issues.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 18,
+      "text": "I am creative in problem-solving.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 19,
+      "text": "I am motivated to improve rural infrastructure.",
+      "category": "Engineering & Technology",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["engineering", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Engineering & Technology"
+    },
+    {
+      "id": 20,
+      "text": "I am confident in public speaking.",
+      "category": "Marketing & Media",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["marketing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Marketing & Media"
+    },
+    {
+      "id": 21,
+      "text": "I am interested in biology and human anatomy.",
+      "category": "Healthcare & Medicine",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["healthcare", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Healthcare & Medicine"
+    },
+    {
+      "id": 22,
+      "text": "I am passionate about sports and fitness.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 23,
+      "text": "I am skilled in design.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 24,
+      "text": "I am motivated by economic growth.",
+      "category": "Finance & Banking",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["finance", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Finance & Banking"
+    },
+    {
+      "id": 25,
+      "text": "I am resilient in facing risks and challenges.",
+      "category": "Entrepreneurship & Startups",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["entrepreneurship", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Entrepreneurship & Startups"
+    },
+    {
+      "id": 26,
+      "text": "I am dedicated to knowledge sharing.",
+      "category": "Education & Teaching",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["education", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Education & Teaching"
+    },
+    {
+      "id": 27,
+      "text": "I am interested in serving the nation through administration.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 28,
+      "text": "I am skilled in communication and motivation.",
+      "category": "Marketing & Media",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["marketing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Marketing & Media"
+    },
+    {
+      "id": 29,
+      "text": "I am interested in promoting cultural diversity.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 30,
+      "text": "I am good at analyzing numbers.",
+      "category": "Finance & Banking",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["finance", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Finance & Banking"
+    },
+    {
+      "id": 31,
+      "text": "I am interested in research.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 32,
+      "text": "I am skilled at diagnosing problems.",
+      "category": "Healthcare & Medicine",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["healthcare", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Healthcare & Medicine"
+    },
+    {
+      "id": 33,
+      "text": "I am interested in marketing fields.",
+      "category": "Marketing & Media",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["marketing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Marketing & Media"
+    },
+    {
+      "id": 34,
+      "text": "I am curious about sustainable farming practices.",
+      "category": "Agriculture & Rural Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["agriculture", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Agriculture & Rural Development"
+    },
+    {
+      "id": 35,
+      "text": "I am skilled at troubleshooting technology.",
+      "category": "Tech Expert (IT & Digital)",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["tech", "career", "assessment"],
+      "weightage": 1.2,
+      "explanation": "This question assesses aptitude for Tech Expert (IT & Digital)"
+    },
+    {
+      "id": 36,
+      "text": "I want to preserve India's art and history.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 37,
+      "text": "I am motivated by cultural exchange.",
+      "category": "Hospitality & Tourism",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["hospitality", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Hospitality & Tourism"
+    },
+    {
+      "id": 38,
+      "text": "I am interested in building and designing systems.",
+      "category": "Engineering & Technology",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["engineering", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Engineering & Technology"
+    },
+    {
+      "id": 39,
+      "text": "I am patient with detailed research.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 40,
+      "text": "I am skilled in motivating students.",
+      "category": "Education & Teaching",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["education", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Education & Teaching"
+    },
+    {
+      "id": 41,
+      "text": "I am interested in public health and community service.",
+      "category": "Healthcare & Medicine",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["healthcare", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Healthcare & Medicine"
+    },
+    {
+      "id": 42,
+      "text": "I am interested in management roles.",
+      "category": "Business & Management",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["business", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Business & Management"
+    },
+    {
+      "id": 43,
+      "text": "I am passionate about protecting the environment.",
+      "category": "Environmental & Sustainability Careers",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["environmental", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Environmental & Sustainability Careers"
+    },
+    {
+      "id": 44,
+      "text": "I am skilled in teamwork and leadership.",
+      "category": "Business & Management",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["business", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Business & Management"
+    },
+    {
+      "id": 45,
+      "text": "I am dedicated to service over profit.",
+      "category": "Social Work & Community Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["social", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Social Work & Community Development"
+    },
+    {
+      "id": 46,
+      "text": "I am interested in financial planning.",
+      "category": "Finance & Banking",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["finance", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Finance & Banking"
+    },
+    {
+      "id": 47,
+      "text": "I am curious about new subjects.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 48,
+      "text": "I am skilled in organizing events.",
+      "category": "Hospitality & Tourism",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["hospitality", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Hospitality & Tourism"
+    },
+    {
+      "id": 49,
+      "text": "I am resilient in facing challenges.",
+      "category": "Entrepreneurship & Startups",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["entrepreneurship", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Entrepreneurship & Startups"
+    },
+    {
+      "id": 50,
+      "text": "I am interested in law and governance.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 51,
+      "text": "I am skilled in analyzing policies.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 52,
+      "text": "I am interested in renewable energy.",
+      "category": "Environmental & Sustainability Careers",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["environmental", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Environmental & Sustainability Careers"
+    },
+    {
+      "id": 53,
+      "text": "I am skilled in editing and reporting.",
+      "category": "Writing & Communication",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["writing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Writing & Communication"
+    },
+    {
+      "id": 54,
+      "text": "I am disciplined in money management.",
+      "category": "Finance & Banking",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["finance", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Finance & Banking"
+    },
+    {
+      "id": 55,
+      "text": "I am interested in cultural organizations.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 56,
+      "text": "I am skilled in reasoning and debating.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 57,
+      "text": "I am motivated by social justice and policy-making.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 58,
+      "text": "I am skilled in analyzing numbers.",
+      "category": "Tech Expert (IT & Digital)",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["tech", "career", "assessment"],
+      "weightage": 1.2,
+      "explanation": "This question assesses aptitude for Tech Expert (IT & Digital)"
+    },
+    {
+      "id": 59,
+      "text": "I am interested in promoting India's heritage.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 60,
+      "text": "I am skilled in motivating communities.",
+      "category": "Social Work & Community Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["social", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Social Work & Community Development"
+    },
+    {
+      "id": 61,
+      "text": "I am interested in competitive exams.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 62,
+      "text": "I am passionate about innovation.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 63,
+      "text": "I am skilled in analyzing complex documents.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 64,
+      "text": "I am interested in solving social issues.",
+      "category": "Social Work & Community Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["social", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Social Work & Community Development"
+    },
+    {
+      "id": 65,
+      "text": "I am skilled in motivating athletes.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 66,
+      "text": "I am interested in museums and archives.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 67,
+      "text": "I am skilled in preparing reports.",
+      "category": "Writing & Communication",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["writing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Writing & Communication"
+    },
+    {
+      "id": 68,
+      "text": "I am interested in tourism development.",
+      "category": "Hospitality & Tourism",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["hospitality", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Hospitality & Tourism"
+    },
+    {
+      "id": 69,
+      "text": "I am skilled in analyzing governance structures.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 70,
+      "text": "I am motivated by teamwork in sports.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 71,
+      "text": "I am skilled in analyzing familiar subjects.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 72,
+      "text": "I am interested in cultural preservation.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 73,
+      "text": "I am skilled in motivating rural communities.",
+      "category": "Agriculture & Rural Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["agriculture", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Agriculture & Rural Development"
+    },
+    {
+      "id": 74,
+      "text": "I am interested in innovation in infrastructure.",
+      "category": "Engineering & Technology",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["engineering", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Engineering & Technology"
+    },
+    {
+      "id": 75,
+      "text": "I am interested in innovation in infrastructure.",
+      "category": "Engineering & Technology",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["engineering", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Engineering & Technology"
+    },
+    {
+      "id": 76,
+      "text": "I am skilled in motivating rural communities.",
+      "category": "Agriculture & Rural Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["agriculture", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Agriculture & Rural Development"
+    },
+    {
+      "id": 77,
+      "text": "I am interested in tourism development.",
+      "category": "Hospitality & Tourism",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["hospitality", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Hospitality & Tourism"
+    },
+    {
+      "id": 78,
+      "text": "I am resilient in competition.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 79,
+      "text": "I am skilled in preparing reports.",
+      "category": "Writing & Communication",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["writing", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Writing & Communication"
+    },
+    {
+      "id": 80,
+      "text": "I am interested in cultural preservation.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 81,
+      "text": "I am disciplined in money management.",
+      "category": "Finance & Banking",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["finance", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Finance & Banking"
+    },
+    {
+      "id": 82,
+      "text": "I am skilled in analyzing governance structures.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 83,
+      "text": "I am motivated by teamwork in sports.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 84,
+      "text": "I am skilled in motivating athletes.",
+      "category": "Sports & Physical Education",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["sports", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Sports & Physical Education"
+    },
+    {
+      "id": 85,
+      "text": "I am interested in museums and archives.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 86,
+      "text": "I am skilled in reasoning and debating.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 87,
+      "text": "I am motivated by social justice and policy-making.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 88,
+      "text": "I am skilled in analyzing complex documents.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 89,
+      "text": "I am interested in solving social issues.",
+      "category": "Social Work & Community Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["social", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Social Work & Community Development"
+    },
+    {
+      "id": 90,
+      "text": "I am interested in competitive exams.",
+      "category": "Civil Services & Governance",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["civil", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Civil Services & Governance"
+    },
+    {
+      "id": 91,
+      "text": "I am passionate about innovation.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 92,
+      "text": "I am skilled in motivating communities.",
+      "category": "Social Work & Community Development",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["social", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Social Work & Community Development"
+    },
+    {
+      "id": 93,
+      "text": "I am interested in promoting India's heritage.",
+      "category": "Artist & Performing Arts",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["artist", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Artist & Performing Arts"
+    },
+    {
+      "id": 94,
+      "text": "I am skilled in analyzing familiar subjects.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    },
+    {
+      "id": 95,
+      "text": "I am interested in renewable energy.",
+      "category": "Environmental & Sustainability Careers",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["environmental", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Environmental & Sustainability Careers"
+    },
+    {
+      "id": 96,
+      "text": "I am resilient in facing risks and challenges.",
+      "category": "Entrepreneurship & Startups",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["entrepreneurship", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Entrepreneurship & Startups"
+    },
+    {
+      "id": 97,
+      "text": "I am skilled in organizing events.",
+      "category": "Hospitality & Tourism",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["hospitality", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Hospitality & Tourism"
+    },
+    {
+      "id": 98,
+      "text": "I am interested in law and governance.",
+      "category": "Law & Legal Services",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["law", "career", "assessment"],
+      "weightage": 1.0,
+      "explanation": "This question assesses aptitude for Law & Legal Services"
+    },
+    {
+      "id": 99,
+      "text": "I am skilled in analyzing familiar subjects.",
+      "category": "Research & Innovation",
+      "options": [
+        { "value": 1, "label": "Strongly Disagree" },
+        { "value": 2, "label": "Disagree" },
+        { "value": 3, "label": "Neutral" },
+        { "value": 4, "label": "Agree" },
+        { "value": 5, "label": "Strongly Agree" }
+      ],
+      "difficulty": "easy",
+      "tags": ["research", "career", "assessment"],
+      "weightage": 1.1,
+      "explanation": "This question assesses aptitude for Research & Innovation"
+    }
+  ],
+  "ratingOptions": [
+    { "value": 1, "label": "Strongly Disagree" },
+    { "value": 2, "label": "Disagree" },
+    { "value": 3, "label": "Neutral" },
+    { "value": 4, "label": "Agree" },
+    { "value": 5, "label": "Strongly Agree" }
+  ]
+}

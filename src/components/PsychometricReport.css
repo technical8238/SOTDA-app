@@ -1,0 +1,344 @@
+/* Psychometric Report Styles */
+.psychometric-report {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Report Actions */
+.report-actions {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* Header Section */
+.report-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.report-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.student-name {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.student-grade, .test-code {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Summary Section */
+.summary-section .card-header {
+  border-radius: 10px 10px 0 0;
+}
+
+.summary-section ul li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.summary-section ul li:last-child {
+  border-bottom: none;
+}
+
+/* Assessment Sections */
+.interest-section, .abilities-section, .workstyle-section {
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.interest-section .card-header,
+.abilities-section .card-header,
+.workstyle-section .card-header {
+  border-radius: 10px 10px 0 0;
+  font-weight: 600;
+}
+
+.interest-item, .ability-item, .workstyle-item {
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.interest-item:hover, .ability-item:hover, .workstyle-item:hover {
+  background: #e9ecef;
+  transform: translateY(-2px);
+}
+
+.interest-name, .ability-name, .workstyle-name {
+  font-weight: 600;
+  color: #495057;
+  text-transform: capitalize;
+}
+
+.interest-score, .ability-score, .workstyle-score {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.progress {
+  height: 8px;
+  border-radius: 4px;
+  background-color: #e9ecef;
+  overflow: hidden;
+}
+
+.progress-bar {
+  transition: width 0.6s ease;
+}
+
+/* Clusters Section */
+.clusters-section .card-header {
+  border-radius: 10px 10px 0 0;
+}
+
+.cluster-card {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.cluster-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cluster-name {
+  color: #007bff;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.cluster-percentage .badge {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+.cluster-description {
+  color: #6c757d;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.pathway-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.pathway-item:last-child {
+  border-bottom: none;
+}
+
+.subject-streams .badge,
+.subject-choices .badge {
+  font-size: 0.8rem;
+  padding: 0.4rem 0.8rem;
+  margin: 0.2rem;
+}
+
+/* Pathways Section */
+.pathways-section .card-header {
+  border-radius: 10px 10px 0 0;
+}
+
+.pathway-item {
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.pathway-item:hover {
+  border-color: #007bff;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.2);
+}
+
+.pathway-name {
+  color: #495057;
+  font-weight: 600;
+}
+
+.pathway-description {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Career Paths Section */
+.career-paths-section .card-header {
+  border-radius: 10px 10px 0 0;
+}
+
+.career-path-card {
+  padding: 1.5rem;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  background: #f8f9fa;
+}
+
+.career-path-category {
+  color: #343a40;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+}
+
+.career-rating .progress {
+  height: 12px;
+  border-radius: 6px;
+}
+
+.career-paths-list h6 {
+  color: #495057;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.career-paths-list ul li {
+  padding: 0.3rem 0;
+  color: #6c757d;
+}
+
+.career-paths-list ul li i {
+  color: #007bff;
+}
+
+/* Print Styles */
+@media print {
+  .report-actions {
+    display: none;
+  }
+  
+  .psychometric-report {
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+  
+  .card {
+    border: 1px solid #000;
+    break-inside: avoid;
+    margin-bottom: 1rem;
+  }
+  
+  .card-header {
+    background: #f8f9fa !important;
+    color: #000 !important;
+    border-bottom: 1px solid #000;
+  }
+  
+  .progress-bar {
+    background: #000 !important;
+  }
+  
+  .badge {
+    border: 1px solid #000 !important;
+    background: #f8f9fa !important;
+    color: #000 !important;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .report-title {
+    font-size: 2rem;
+  }
+  
+  .student-name {
+    font-size: 1.5rem;
+  }
+  
+  .cluster-card {
+    margin-bottom: 1rem;
+  }
+  
+  .career-path-card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Animation and Transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.psychometric-report .card {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Custom Progress Bar Colors */
+.progress-bar.bg-success {
+  background: linear-gradient(90deg, #28a745, #20c997) !important;
+}
+
+.progress-bar.bg-info {
+  background: linear-gradient(90deg, #17a2b8, #007bff) !important;
+}
+
+.progress-bar.bg-warning {
+  background: linear-gradient(90deg, #ffc107, #fd7e14) !important;
+}
+
+.progress-bar.bg-danger {
+  background: linear-gradient(90deg, #dc3545, #e83e8c) !important;
+}
+
+/* Badge Styles */
+.badge {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Card Hover Effects */
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Loading State */
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+/* Error State */
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #f5c6cb;
+  margin: 1rem 0;
+}
+
+/* Success State */
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #c3e6cb;
+  margin: 1rem 0;
+}
