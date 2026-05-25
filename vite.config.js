@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
 
-  base: '/SOTDA-Student-on-time-decision-application-/',
+  base: '/',
 
   server: {
     port: 5173,
