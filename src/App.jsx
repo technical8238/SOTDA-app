@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import './App.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './styles/custom.css';
@@ -26,6 +26,7 @@ function App() {
           <Route path="/register" element={<><Navbar /><Register /></>} />
           <Route path="/forgot-password" element={<><Navbar /><ForgotPassword /></>} />
           <Route path="/student-dashboard" element={<StudentDashboard />} />
+          <Route path="/student" element={<StudentDashboard />} />
           <Route path="/about" element={<><Navbar /><About /></>} />
           <Route path="/contact" element={<><Navbar /><Contact /></>} />
           <Route path="/guidance/10th" element={<><Navbar /><GuidanceAfter10th /></>} />

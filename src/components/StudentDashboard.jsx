@@ -1016,4 +1016,13 @@ function StudentDashboard() {
           </div>
 
           {/* Tab Content */}
+          <section className="tab-content-area">
+            {renderTabContent()}
+          </section>
+        </main>
+      </div>
+    </div>
+  );
+}
+
 export default StudentDashboard;
